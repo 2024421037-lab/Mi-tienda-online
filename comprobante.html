@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Comprobante | ALTIUS CEREALS</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/estilo.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-success">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+
+🌾 ALTIUS CEREALS
+
+</a>
+
+</div>
+
+</nav>
+
+
+
+<div class="container my-5">
+
+<div class="card shadow p-4">
+
+<h2 class="text-center">
+
+🧾 Comprobante de Compra
+
+</h2>
+
+<hr>
+
+<h4 class="text-center">
+
+📦 Seguimiento del Pedido
+
+</h4>
+
+<div class="progress mb-3" style="height:30px;">
+
+<div
+id="barraEstado"
+class="progress-bar bg-warning"
+role="progressbar"
+style="width:25%;">
+
+Pedido recibido
+
+</div>
+
+</div>
+
+<p
+id="textoEstado"
+class="text-center fw-bold">
+
+Estado: Pendiente
+
+</p>
+
+<hr>
+
+<div id="datosCliente">
+
+</div>
+
+<hr>
+
+<h4>
+
+🛒 Productos
+
+</h4>
+
+<div id="productosCompra">
+
+</div>
+
+<hr>
+
+<h3 class="text-end">
+
+💰 Total:
+
+<span id="totalCompra">
+
+</span>
+
+</h3>
+
+<div class="text-center mt-4">
+
+<button
+class="btn btn-success"
+onclick="window.print()">
+
+🖨 Imprimir comprobante
+
+</button>
+
+<a
+href="index.html"
+class="btn btn-secondary">
+
+🏠 Volver al inicio
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/comprobante.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Comentarios | Cebada Vital</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="container my-5">
+
+
+<h2 class="text-center">
+
+⭐ Opiniones de clientes
+
+</h2>
+
+
+
+<div class="card shadow p-4 mt-4">
+
+
+
+<input 
+id="nombreComentario"
+class="form-control mb-3"
+placeholder="Tu nombre">
+
+
+
+<select 
+id="productoComentario"
+class="form-control mb-3">
+
+
+<option>
+Cereal de Cebada Clásico
+</option>
+
+
+<option>
+Cereal de Cebada con Miel
+</option>
+
+
+<option>
+Pack Familiar
+</option>
+
+
+</select>
+
+
+
+
+<select 
+id="estrellas"
+class="form-control mb-3">
+
+
+<option value="5">
+⭐⭐⭐⭐⭐
+</option>
+
+
+<option value="4">
+⭐⭐⭐⭐
+</option>
+
+
+<option value="3">
+⭐⭐⭐
+</option>
+
+
+<option value="2">
+⭐⭐
+</option>
+
+
+<option value="1">
+⭐
+</option>
+
+
+</select>
+
+
+
+
+
+<textarea 
+id="textoComentario"
+class="form-control mb-3"
+placeholder="Escribe tu comentario">
+</textarea>
+
+
+
+
+<button 
+onclick="guardarComentario()"
+class="btn btn-success w-100">
+
+Enviar comentario
+
+</button>
+
+
+
+</div>
+
+
+
+
+<h3 class="mt-5">
+
+Comentarios recientes
+
+</h3>
+
+
+<div id="listaComentarios">
+
+</div>
+
+
+</div>
+
+
+
+<script src="js/comentarios.js"></script>
+
+
+</body>
+
+</html>

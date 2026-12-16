@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi Carrito | ALTIUS CEREALS</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilo.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-success">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+
+            🌾 ALTIUS CEREALS
+
+        </a>
+
+    </div>
+
+</nav>
+
+<div class="container my-5">
+
+    <h2 class="mb-4">
+
+        🛒 Mi Carrito
+
+    </h2>
+
+    <table class="table table-bordered table-hover">
+
+        <thead class="table-success">
+
+            <tr>
+
+                <th>Producto</th>
+
+                <th>Precio</th>
+
+                <th>Cantidad</th>
+
+                <th>Subtotal</th>
+
+                <th>Acción</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="listaCarrito">
+
+        </tbody>
+
+    </table>
+
+    <div class="text-end">
+
+        <h3>
+
+            Total:
+            <span id="total">
+
+                S/ 0.00
+
+            </span>
+
+        </h3>
+
+        <button onclick="irAPago()" class="btn btn-success btn-lg">
+
+    Continuar Compra
+
+</button>
+    </div>
+
+</div>
+
+<script src="js/carrito.js"></script>
+
+</body>
+
+</html>
