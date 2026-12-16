@@ -1,0 +1,1356 @@
+body{
+    background:#f8f9fa;
+    font-family:'Segoe UI',sans-serif;
+}
+
+
+/*==============================
+BARRA SUPERIOR
+==============================*/
+
+.barra-superior{
+    background:#2E7D32;
+    color:white;
+    padding:8px 0;
+    font-size:14px;
+}
+
+
+.logo{
+    color:#2E7D32 !important;
+    font-size:30px;
+     margin-left:-60px;
+}
+
+
+
+/*==============================
+NAVBAR
+==============================*/
+
+.navbar-collapse{
+    display:flex;
+    align-items:center;
+    flex-wrap:nowrap;
+}
+
+
+.navbar-nav{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:8px;
+}
+
+
+.nav-link{
+    font-weight:600;
+    white-space:nowrap;
+}
+
+
+.nav-link:hover{
+    color:#2E7D32 !important;
+}
+
+
+
+/*==============================
+BUSCADOR
+==============================*/
+
+
+.buscador{
+
+    width:230px !important;
+    margin-left:auto;
+    margin-right:14px;
+
+}
+
+
+.buscador-container{
+
+    position:relative;
+    width:230px !important;
+
+}
+
+
+#buscarProducto{
+
+    width:230px !important;
+
+}
+
+
+#btnBuscar{
+
+    width:42px;
+    height:38px;
+    margin-left:8px;
+
+}
+
+
+/* RESULTADO BUSQUEDA */
+
+.lista-busqueda{
+
+    position:absolute;
+    top:45px;
+    left:0;
+
+    width:230px !important;
+
+    background:white;
+
+    z-index:9999;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+    overflow:hidden;
+
+}
+
+
+.item-busqueda{
+
+    padding:8px 12px;
+    font-size:14px;
+    cursor:pointer;
+
+}
+
+
+.item-busqueda:hover{
+
+    background:#198754;
+    color:white;
+
+}
+
+
+
+/*==============================
+USUARIO Y CARRITO
+==============================*/
+
+
+#usuarioMenu{
+
+    display:flex;
+    align-items:center;
+    gap:5px;
+    margin-left:10px;
+
+}
+
+
+#usuarioMenu .btn{
+
+    padding:6px 10px;
+    font-size:14px;
+
+}
+
+
+.navbar .btn-warning{
+
+    margin-left:10px !important;
+    white-space:nowrap;
+
+}
+
+
+
+
+/*==============================
+BANNER PRINCIPAL
+==============================*/
+
+
+.banner-img{
+
+    height:400px;
+    width:50%;
+    object-fit:cover;
+    filter:brightness(70%);
+
+}
+
+
+.carousel-caption{
+
+    bottom:25%;
+
+}
+
+
+.carousel-caption h1{
+
+    font-size:45px;
+    font-weight:bold;
+
+}
+
+
+.carousel-caption p{
+
+    font-size:20px;
+
+}
+
+
+.carousel-caption .btn{
+
+    padding:12px 35px;
+    border-radius:30px;
+
+}
+
+
+
+
+/*==============================
+PRODUCTOS
+==============================*/
+
+
+.producto{
+
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.3s;
+    height:100%;
+
+}
+
+
+
+.producto:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+
+
+.producto{
+
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    background:#fff;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.producto:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+}
+
+
+
+.producto .card-body{
+
+    min-height:260px;
+
+}
+
+
+
+.producto .btn{
+
+    border-radius:25px;
+    font-weight:bold;
+
+}
+
+
+
+.descuento{
+
+    position:absolute;
+
+    top:15px;
+    left:15px;
+
+    background:#dc3545;
+
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    z-index:10;
+
+}
+
+
+
+
+/*==============================
+BENEFICIOS
+==============================*/
+
+
+.beneficio{
+
+    border:none;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+
+.beneficio:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+/*==============================
+SECCIONES VERDES
+==============================*/
+
+
+.footer{
+
+    background:#198754;
+
+    color:white;
+
+    padding:40px 0;
+
+}
+
+
+.footer h4{
+
+    font-weight:bold;
+
+}
+
+
+.red-social{
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+
+.red-social:hover{
+
+    text-decoration:underline;
+
+}
+
+
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+
+@media(max-width:992px){
+
+    .navbar-collapse{
+
+        flex-wrap:wrap;
+
+    }
+
+
+    .buscador{
+
+        width:100% !important;
+        margin:10px 0;
+
+    }
+
+
+    #buscarProducto{
+
+        width:100% !important;
+
+    }
+
+
+    .banner-img{
+
+        height:300px;
+
+    }
+
+
+    .carousel-caption h1{
+
+        font-size:30px;
+
+    }
+
+}
+
+
+/* Mover menú Inicio Productos Nosotros Contacto hacia la derecha */
+
+.navbar-nav{
+    margin-left:80px !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*=========================================
+ ALTIUS CEREALES
+ ESTILO NOSOTROS PROFESIONAL
+=========================================*/
+
+
+.pagina-nosotros{
+
+    background:#faf8f2;
+
+    font-family:'Segoe UI',sans-serif;
+
+}
+
+
+
+/* NAVBAR */
+
+
+.pagina-nosotros .navbar-brand{
+
+
+    color:#2f6b3b !important;
+
+
+    font-weight:800;
+
+
+    letter-spacing:1px;
+
+
+}
+
+
+
+
+
+/*==============================
+ CABECERA
+==============================*/
+
+
+.nosotros-header{
+
+
+    background:
+
+    linear-gradient(
+    120deg,
+    #2f6b3b,
+    #c49a37
+    );
+
+
+    padding:70px 0;
+
+
+    color:white;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+
+
+.nosotros-header h1{
+
+
+    font-size:50px;
+
+
+    font-weight:800;
+
+
+    animation:tituloEntrada 1s ease;
+
+
+}
+
+
+
+
+.nosotros-header p{
+
+
+    font-size:20px;
+
+
+    max-width:750px;
+
+
+    margin:auto;
+
+
+    animation:tituloEntrada 1.3s ease;
+
+
+}
+
+
+
+
+@keyframes tituloEntrada{
+
+
+from{
+
+
+opacity:0;
+
+
+transform:translateY(-40px);
+
+
+}
+
+
+to{
+
+
+opacity:1;
+
+
+transform:translateY(0);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/*==============================
+ FOTOS MOVIMIENTO EQUIPO
+==============================*/
+
+
+.equipo-movimiento{
+
+
+    overflow:hidden;
+
+
+    width:100%;
+
+
+    margin-top:45px;
+
+
+}
+
+
+
+
+.equipo-slider{
+
+
+    display:flex;
+
+
+    gap:30px;
+
+
+    width:max-content;
+
+
+    animation:
+
+    moverFotos 10s linear infinite;
+
+
+}
+
+
+
+
+.persona-movil{
+
+
+    background:white;
+
+
+    color:#333;
+
+
+    width:210px;
+
+
+    padding:20px;
+
+
+    border-radius:25px;
+
+
+
+    box-shadow:
+
+
+    0 15px 35px rgba(0,0,0,.20);
+
+
+
+    transition:.4s;
+
+
+}
+
+
+
+
+.persona-movil:hover{
+
+
+    transform:translateY(-10px);
+
+
+}
+
+
+
+
+.persona-movil img{
+
+
+    width:130px;
+
+
+    height:130px;
+
+
+    object-fit:cover;
+
+
+    border-radius:50%;
+
+
+    border:5px solid #c49a37;
+
+
+}
+
+
+
+
+.persona-movil h5{
+
+
+    margin-top:15px;
+
+
+    color:#2f6b3b;
+
+
+    font-weight:800;
+
+
+}
+
+
+
+
+.persona-movil span{
+
+
+    color:#777;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+
+/* MOVIMIENTO DERECHA A IZQUIERDA */
+
+
+@keyframes moverFotos{
+
+
+from{
+
+
+transform:translateX(100%);
+
+
+}
+
+
+to{
+
+
+transform:translateX(-100%);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/*==============================
+ QUIENES SOMOS
+==============================*/
+
+
+.imagen-nosotros{
+
+
+    border-radius:30px;
+
+
+    border:8px solid white;
+
+
+    box-shadow:
+
+
+    0 20px 45px rgba(0,0,0,.18);
+
+
+    transition:.5s;
+
+
+}
+
+
+
+
+.imagen-nosotros:hover{
+
+
+    transform:scale(1.05);
+
+
+}
+
+
+
+
+.pagina-nosotros h2{
+
+
+    color:#2f6b3b;
+
+
+    font-weight:800;
+
+
+    font-size:36px;
+
+
+}
+
+
+
+
+
+
+
+/*==============================
+ MISION Y VISION
+==============================*/
+
+
+.tarjeta-info{
+
+
+    border:none!important;
+
+
+    border-radius:25px!important;
+
+
+    background:white;
+
+
+    box-shadow:
+
+
+    0 10px 30px rgba(0,0,0,.10)!important;
+
+
+    transition:.5s;
+
+
+}
+
+
+
+
+.tarjeta-info:hover{
+
+
+    transform:translateY(-10px);
+
+
+    box-shadow:
+
+
+    0 20px 40px rgba(0,0,0,.18)!important;
+
+
+}
+
+
+
+
+.tarjeta-info h3{
+
+
+    color:#c49a37;
+
+
+    font-weight:800;
+
+
+}
+
+
+
+
+
+
+
+/*==============================
+ EQUIPO
+==============================*/
+
+
+.equipo-card{
+
+
+    border:none!important;
+
+
+    border-radius:25px!important;
+
+
+    overflow:hidden;
+
+
+    box-shadow:
+
+
+    0 10px 30px rgba(0,0,0,.12);
+
+
+
+    transition:.5s;
+
+
+}
+
+
+
+
+.equipo-card img{
+
+
+    height:280px;
+
+
+    object-fit:cover;
+
+
+}
+
+
+
+
+.equipo-card:hover{
+
+
+    transform:translateY(-12px);
+
+
+}
+
+
+
+
+.equipo-card h5{
+
+
+    color:#2f6b3b;
+
+
+    font-weight:800;
+
+
+}
+
+
+
+
+.equipo-card .badge{
+
+
+    background:#c49a37!important;
+
+
+    padding:10px 20px;
+
+
+    border-radius:30px;
+
+
+}
+
+
+
+
+
+
+
+/*==============================
+ RESPONSIVE
+==============================*/
+
+
+@media(max-width:768px){
+
+
+.nosotros-header h1{
+
+
+font-size:35px;
+
+
+}
+
+
+
+.persona-movil{
+
+
+width:170px;
+
+
+}
+
+
+
+.persona-movil img{
+
+
+width:100px;
+
+
+height:100px;
+
+
+}
+
+
+}
+
+
+.logo-marca{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-marca img{
+    width:60px;
+    height:60px;
+    object-fit:contain;
+}
+
+
+
+/*=============================================================================================================*/
+
+
+
+
+
+
+
+
+/*==========================
+    PÁGINA CONTACTO
+==========================*/
+
+.contacto-banner{
+    background: linear-gradient(135deg,#2E7D32,#4CAF50,#C49A37);
+    color:#fff;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.contacto-banner h1{
+    font-size:55px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.contacto-banner p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+}
+
+.contacto-card,
+.contacto-form,
+.mapa-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.contacto-card:hover,
+.contacto-form:hover,
+.mapa-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+}
+
+.contacto-card{
+    padding:30px;
+}
+
+.contacto-form{
+    padding:30px;
+}
+
+.dato{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:25px;
+}
+
+.icono{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:24px;
+}
+
+.telefono{
+    background:#2E7D32;
+}
+
+.correo{
+    background:#E53935;
+}
+
+.ubicacion{
+    background:#1976D2;
+}
+
+.horario{
+    background:#F9A825;
+}
+
+.redes{
+    display:grid;
+    gap:12px;
+}
+
+.redes a{
+    text-decoration:none;
+    color:#fff;
+    padding:14px;
+    border-radius:12px;
+    font-weight:bold;
+    transition:.3s;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+}
+
+.facebook{
+    background:#1877F2;
+}
+
+.instagram{
+    background:linear-gradient(45deg,#833AB4,#E1306C,#FCAF45);
+}
+
+.tiktok{
+    background:#000;
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.redes a:hover{
+    transform:scale(1.05);
+    color:white;
+}
+
+.btn-enviar{
+    background:#2E7D32;
+    color:white;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-enviar:hover{
+    background:#1B5E20;
+    color:white;
+}
+
+.form-control{
+    border-radius:12px;
+    padding:12px;
+}
+
+.form-control:focus{
+    border-color:#2E7D32;
+    box-shadow:0 0 8px rgba(46,125,50,.30);
+}
+
+iframe{
+    border-radius:18px;
+}
+
+.footer-contacto{
+    background:#1B5E20;
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+    margin-top:50px;
+}
+
+.footer-contacto h4{
+    font-weight:bold;
+}
+
+@media(max-width:992px){
+
+.contacto-banner h1{
+    font-size:40px;
+}
+
+.contacto-banner p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.contacto-banner{
+    padding:60px 15px;
+}
+
+.contacto-banner h1{
+    font-size:32px;
+}
+
+.contacto-banner p{
+    font-size:16px;
+}
+
+.dato{
+    flex-direction:column;
+    text-align:center;
+}
+
+.icono{
+    margin-bottom:10px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+/*=========================================
+      CONTACTO PROFESIONAL
+=========================================*/
+
+body{
+    background:#f5f7f5;
+}
+
+.contacto-titulo{
+    background:linear-gradient(135deg,#2E7D32,#C49A37);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+    border-radius:0 0 30px 30px;
+}
+
+.contacto-titulo h1{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.contacto-titulo p{
+    font-size:20px;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 35px rgba(0,0,0,.15);
+}
+
+.card h3{
+    color:#2E7D32;
+    font-weight:bold;
+}
+
+.card p{
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+form input,
+form textarea{
+    border-radius:12px !important;
+    padding:12px;
+    border:1px solid #ddd;
+}
+
+form input:focus,
+form textarea:focus{
+    border-color:#2E7D32;
+    box-shadow:0 0 10px rgba(46,125,50,.25);
+}
+
+.btn-success{
+    background:#2E7D32 !important;
+    border:none;
+    border-radius:30px;
+    font-weight:bold;
+    padding:12px;
+}
+
+.btn-success:hover{
+    background:#1B5E20 !important;
+}
+
+.btn-primary{
+    background:#1877F2;
+    border:none;
+}
+
+.btn-danger{
+    background:linear-gradient(45deg,#833AB4,#E1306C,#FCAF45);
+    border:none;
+}
+
+.btn-dark{
+    background:#000;
+    border:none;
+}
+
+iframe{
+    border-radius:20px;
+}
+
+.bi{
+    font-size:22px;
+    margin-right:8px;
+}
+
+@media(max-width:768px){
+
+.contacto-titulo h1{
+    font-size:35px;
+}
+
+.contacto-titulo p{
+    font-size:16px;
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+}s
